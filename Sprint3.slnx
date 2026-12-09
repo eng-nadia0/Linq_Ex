@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LinqExercises/LinqExercises.csproj" />
+  <Project Path="SalesDashboard/SalesDashboard.csproj" />
+</Solution>

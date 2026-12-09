@@ -1,0 +1,14 @@
+/Users/mayarabdelshafi/Sprint3/LinqExercises/bin/Debug/net10.0/LinqExercises
+/Users/mayarabdelshafi/Sprint3/LinqExercises/bin/Debug/net10.0/LinqExercises.deps.json
+/Users/mayarabdelshafi/Sprint3/LinqExercises/bin/Debug/net10.0/LinqExercises.runtimeconfig.json
+/Users/mayarabdelshafi/Sprint3/LinqExercises/bin/Debug/net10.0/LinqExercises.dll
+/Users/mayarabdelshafi/Sprint3/LinqExercises/bin/Debug/net10.0/LinqExercises.pdb
+/Users/mayarabdelshafi/Sprint3/LinqExercises/obj/Debug/net10.0/LinqExercises.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mayarabdelshafi/Sprint3/LinqExercises/obj/Debug/net10.0/LinqExercises.AssemblyInfoInputs.cache
+/Users/mayarabdelshafi/Sprint3/LinqExercises/obj/Debug/net10.0/LinqExercises.AssemblyInfo.cs
+/Users/mayarabdelshafi/Sprint3/LinqExercises/obj/Debug/net10.0/LinqExercises.csproj.CoreCompileInputs.cache
+/Users/mayarabdelshafi/Sprint3/LinqExercises/obj/Debug/net10.0/LinqExercises.dll
+/Users/mayarabdelshafi/Sprint3/LinqExercises/obj/Debug/net10.0/refint/LinqExercises.dll
+/Users/mayarabdelshafi/Sprint3/LinqExercises/obj/Debug/net10.0/LinqExercises.pdb
+/Users/mayarabdelshafi/Sprint3/LinqExercises/obj/Debug/net10.0/LinqExercises.genruntimeconfig.cache
+/Users/mayarabdelshafi/Sprint3/LinqExercises/obj/Debug/net10.0/ref/LinqExercises.dll

@@ -1,0 +1,14 @@
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/bin/Debug/net10.0/SalesDashboard
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/bin/Debug/net10.0/SalesDashboard.deps.json
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/bin/Debug/net10.0/SalesDashboard.runtimeconfig.json
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/bin/Debug/net10.0/SalesDashboard.dll
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/bin/Debug/net10.0/SalesDashboard.pdb
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/obj/Debug/net10.0/SalesDashboard.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/obj/Debug/net10.0/SalesDashboard.AssemblyInfoInputs.cache
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/obj/Debug/net10.0/SalesDashboard.AssemblyInfo.cs
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/obj/Debug/net10.0/SalesDashboard.csproj.CoreCompileInputs.cache
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/obj/Debug/net10.0/SalesDashboard.dll
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/obj/Debug/net10.0/refint/SalesDashboard.dll
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/obj/Debug/net10.0/SalesDashboard.pdb
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/obj/Debug/net10.0/SalesDashboard.genruntimeconfig.cache
+/Users/mayarabdelshafi/Sprint3/SalesDashboard/obj/Debug/net10.0/ref/SalesDashboard.dll
